@@ -3,3 +3,4 @@
 1. [Why do we need Virtual Functions in C++?](https://stackoverflow.com/questions/2391679/why-do-we-need-virtual-functions-in-c#comment46247321_2392656)
 1. [Object-Oriented and Advanced Programming](http://umich.edu/~eecs381/)
 1. [sizeof Array](http://www.cplusplus.com/faq/sequences/arrays/sizeof-array/)
+1. [UTF-8 vs Unicode](https://stackoverflow.com/questions/643694/utf-8-vs-unicode)
