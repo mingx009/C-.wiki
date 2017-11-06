@@ -4,3 +4,4 @@
 1. [Object-Oriented and Advanced Programming](http://umich.edu/~eecs381/)
 1. [sizeof Array](http://www.cplusplus.com/faq/sequences/arrays/sizeof-array/)
 1. [UTF-8 vs Unicode](https://stackoverflow.com/questions/643694/utf-8-vs-unicode)
+1. [byte string vs. unicode string. Python](https://stackoverflow.com/questions/10060411/byte-string-vs-unicode-string-python#)
